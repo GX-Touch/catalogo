@@ -398,6 +398,33 @@
       "AdminNor": "0",
       "AdminCloud": "0",
       "PrinterLabel": "0"
+
+},
+
+  "1111": {
+      "--- COMENTARIO ---": "Leidys Chinos Negros",
+      "serialUnico": "1111",
+      "nombreEmpresa": "Emprendimiento Leidys Milano",
+      "rif": "J-503763167",
+      "cajaV": "CAJA 1",
+      "nombreApellido": "Leidys Milano",
+      "telefono": "4123533295",
+      "correo": "0@gmail.com",
+      "direccion": "Constituyente, Entrada Del Nazareno, Antiguo Chino Negro- Maturín Edo. Monagas.",
+      "ciudad": "Maturín, Monagas",
+      "status": "HABILITADO",
+      "fechaActivacion": "22/12/2026",
+      "fechaVencimiento": "22/12/2027",
+      "WhatsApp": "0",
+      "Cantina": "0",
+      "Restaurante": "0",
+      "Catalogo": "0",
+      "AppCredito": "0",
+      "ConsultorP": "0",
+      "VisorP": "0",
+      "AdminNor": "0",
+      "AdminCloud": "0",
+      "PrinterLabel": "0"
     
   }
 }
